@@ -1,0 +1,9 @@
+[[project]]
+default-method = "Abuild"
+method = ["Abuild"]
+
+[[project.env]]
+self-hosted = true
+type = "extra"
+target-os = "800"
+build-arch = "x86_64"
